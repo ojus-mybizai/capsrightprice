@@ -45,11 +45,11 @@ export default function Deals() {
             This Week's Deals
           </span>
           <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
-            Steal these before they're gone
+            Aaj ke best deals
           </h2>
           <p className="mt-4 text-ink/60">
-            Stock changes daily. Prices shown are indicative — message us for live
-            availability and the best price.
+            Stock changes daily. Prices are indicative — WhatsApp us for live
+            availability, EMI options aur the best price. Free Raipur delivery on all.
           </p>
         </div>
         <a
@@ -85,6 +85,9 @@ export default function Deals() {
                 <span className="text-sm text-ink/40 line-through">{d.mrp}</span>
               </div>
               <span className="mt-1 text-xs font-bold text-mint">Save {d.off} today</span>
+              <span className="mt-2 text-[11px] font-medium text-ink/50">
+                Easy EMI · UPI · Cash
+              </span>
               <a
                 href={waLink(enquiry(`${d.name} (seen at ${d.price})`))}
                 target="_blank"

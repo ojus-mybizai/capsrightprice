@@ -1,35 +1,35 @@
-import { Tag, Shield, Sparkle, Truck, Wrench, Star } from "./icons";
+import { Tag, Shield, Sparkle, Truck, Wallet, Star } from "./icons";
 
 const points = [
   {
     icon: Tag,
-    title: "Genuinely Lower Prices",
-    desc: "Factory-second pricing means you save up to 50% off MRP on the exact same Whirlpool models.",
+    title: "Sahi Daam, Always",
+    desc: "Factory-second pricing means up to 50% off MRP on the exact same Whirlpool models. Bilkul sahi price.",
   },
   {
     icon: Shield,
-    title: "Brand Warranty Included",
-    desc: "Every appliance carries valid manufacturer warranty — full peace of mind, no compromises.",
+    title: "Full Brand Warranty",
+    desc: "Every appliance carries valid Whirlpool manufacturer warranty — full peace of mind, no compromise.",
   },
   {
     icon: Sparkle,
     title: "Only Cosmetic Marks",
-    desc: "Tiny scratches or dents on the outside. Performance, internals and features are 100% perfect.",
+    desc: "Sirf a tiny scratch or dent on the outside. Performance, internals and features are 100% perfect.",
+  },
+  {
+    icon: Wallet,
+    title: "Easy EMI · UPI · Cash",
+    desc: "Pay your way — no-cost EMI options, all UPI apps, cards and cash accepted. Aapki suvidha, aapka tareeka.",
   },
   {
     icon: Truck,
-    title: "Doorstep Delivery",
-    desc: "Fast, safe delivery across Raipur and nearby areas — we bring your savings right home.",
-  },
-  {
-    icon: Wrench,
-    title: "Installation Support",
-    desc: "Professional installation and demo so your new appliance is ready to use from day one.",
+    title: "Free Delivery & Install",
+    desc: "Free doorstep delivery across Raipur and nearby areas, plus professional installation and demo.",
   },
   {
     icon: Star,
-    title: "Trusted by Thousands",
-    desc: "5,000+ happy families across Chhattisgarh have furnished their homes with us.",
+    title: "Trusted by 5,000+ Homes",
+    desc: "Thousands of happy families across Raipur and Chhattisgarh have furnished their homes with us.",
   },
 ];
 
@@ -47,11 +47,11 @@ export default function WhyUs() {
             Why CAPS Right Price
           </span>
           <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight sm:text-4xl">
-            Exceptional appliances, honestly priced
+            Asli Whirlpool, sahi daam
           </h2>
           <p className="mt-4 text-white/60">
-            We removed the showroom markup — not the quality. Here's what makes us
-            Raipur's smartest place to buy appliances.
+            We removed the showroom markup — not the quality. Genuine appliances, full
+            warranty, easy EMI aur free delivery. That's the CAPS Right Price promise.
           </p>
         </div>
 

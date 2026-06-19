@@ -1,5 +1,10 @@
 import { site, waLink } from "@/lib/site";
-import { Phone, MapPin, Clock, WhatsApp, ArrowRight } from "./icons";
+import { Phone, MapPin, Clock, WhatsApp, ArrowRight, Truck, Wallet } from "./icons";
+
+const perks = [
+  { icon: Truck, label: "Free Raipur Delivery" },
+  { icon: Wallet, label: "Easy EMI · UPI · Cash" },
+];
 
 export default function Visit() {
   return (
@@ -13,14 +18,26 @@ export default function Visit() {
               Visit the Store
             </span>
             <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight sm:text-4xl">
-              Come see the savings in person
+              Aaiye, dekhiye, le jaiye
             </h2>
             <p className="mt-4 max-w-md text-white/75">
-              Walk in today, pick your appliance, and walk out with a deal you'll
-              brag about. Our team is ready to help you find the perfect fit.
+              Walk in today, inspect any appliance in person, and take home a deal
+              worth bragging about. Our team is ready to help you find the perfect fit.
             </p>
 
-            <div className="mt-9 space-y-5">
+            {/* India-focused perks */}
+            <div className="mt-6 flex flex-wrap gap-2">
+              {perks.map((p) => (
+                <span
+                  key={p.label}
+                  className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold text-white"
+                >
+                  <p.icon className="w-4 h-4 text-amber-soft" /> {p.label}
+                </span>
+              ))}
+            </div>
+
+            <div className="mt-8 space-y-5">
               <ContactRow icon={<MapPin className="w-5 h-5" />} label="Address" value={site.address} />
               <ContactRow icon={<Phone className="w-5 h-5" />} label="Call" value={site.phoneDisplay} />
               <ContactRow icon={<Clock className="w-5 h-5" />} label="Open" value={site.hours} />
