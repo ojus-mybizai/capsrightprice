@@ -1,0 +1,13 @@
+# Netlify configuration for the static Next.js export.
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Serve a friendly 404 for unknown paths.
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
