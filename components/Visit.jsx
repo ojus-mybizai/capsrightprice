@@ -8,16 +8,16 @@ const perks = [
 
 export default function Visit() {
   return (
-    <section id="visit" className="mx-auto max-w-7xl px-5 py-24 lg:px-8">
-      <div className="overflow-hidden rounded-[2.5rem] bg-brand text-white shadow-[0_40px_80px_-30px_rgba(10,75,212,0.6)]">
+    <section id="visit" className="mx-auto max-w-7xl px-5 py-16 sm:py-24 lg:px-8">
+      <div className="overflow-hidden rounded-[1.75rem] bg-brand text-white shadow-[0_40px_80px_-30px_rgba(10,75,212,0.6)] sm:rounded-[2.5rem]">
         <div className="grid lg:grid-cols-2">
           {/* Left: CTA */}
-          <div className="relative p-9 sm:p-12 lg:p-14">
+          <div className="relative p-7 sm:p-12 lg:p-14">
             <div className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-white/10 blur-2xl" />
             <span className="text-sm font-bold uppercase tracking-[0.2em] text-amber-soft">
               Visit the Store
             </span>
-            <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight sm:text-4xl">
+            <h2 className="mt-3 font-display text-[1.75rem] font-extrabold leading-tight tracking-tight sm:text-4xl">
               Aaiye, dekhiye, le jaiye
             </h2>
             <p className="mt-4 max-w-md text-white/75">
@@ -43,7 +43,7 @@ export default function Visit() {
               <ContactRow icon={<Clock className="w-5 h-5" />} label="Open" value={site.hours} />
             </div>
 
-            <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+            <div className="mt-8 flex flex-col gap-3 sm:mt-10 sm:flex-row">
               <a
                 href={waLink(
                   "Hi CAPS Right Price 👋 I'd like to know what's in stock and the best prices. Please help me."
@@ -67,7 +67,7 @@ export default function Visit() {
           </div>
 
           {/* Right: Map */}
-          <div className="relative min-h-[320px] bg-brand-dark lg:min-h-full">
+          <div className="relative min-h-[240px] bg-brand-dark sm:min-h-[320px] lg:min-h-full">
             <iframe
               title="CAPS Right Price location"
               src={`https://maps.google.com/maps?q=${site.mapQuery}&t=&z=13&ie=UTF8&iwloc=&output=embed`}

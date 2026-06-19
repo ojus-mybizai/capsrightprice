@@ -9,10 +9,11 @@ import Testimonials from "@/components/Testimonials";
 import Visit from "@/components/Visit";
 import Footer from "@/components/Footer";
 import FloatingCTA from "@/components/FloatingCTA";
+import MobileCTABar from "@/components/MobileCTABar";
 
 export default function Home() {
   return (
-    <main className="relative">
+    <main className="relative pb-16 sm:pb-0">
       <Navbar />
       <Hero />
       <Marquee />
@@ -24,6 +25,7 @@ export default function Home() {
       <Visit />
       <Footer />
       <FloatingCTA />
+      <MobileCTABar />
     </main>
   );
 }

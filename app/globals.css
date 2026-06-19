@@ -29,6 +29,9 @@ body {
   color: var(--color-ink);
   font-family: var(--font-sans), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
+  /* Hard guard against any element pushing a horizontal scroll on mobile. */
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 /* Subtle entrance animation */

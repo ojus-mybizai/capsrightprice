@@ -23,13 +23,13 @@ const steps = [
 
 export default function HowItWorks() {
   return (
-    <section id="how" className="bg-cloud py-24">
+    <section id="how" className="bg-cloud py-20 sm:py-24">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
           <span className="text-sm font-bold uppercase tracking-[0.2em] text-brand">
             How It Works
           </span>
-          <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
+          <h2 className="mt-3 font-display text-[1.75rem] font-extrabold leading-tight tracking-tight text-ink sm:text-4xl">
             What is a "Factory Second"?
           </h2>
           <p className="mt-4 text-ink/60">
@@ -39,7 +39,7 @@ export default function HowItWorks() {
           </p>
         </div>
 
-        <div className="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid gap-4 sm:mt-16 sm:gap-6 md:grid-cols-2 lg:grid-cols-4">
           {steps.map((s, i) => (
             <div key={s.n} className="relative">
               <div className="rounded-3xl border border-ink/8 bg-white p-7 transition hover:shadow-lg">
